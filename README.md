@@ -19,8 +19,9 @@ My personal blog using issues and GitHub Actions
 - [AI Agent 横向对比：OpenClaw / Hermes Agent / Codex / Claude Code](https://github.com/Quitino/gitblog/issues/10)--2026-05-07
 - [同一电脑多git账号配置](https://github.com/Quitino/gitblog/issues/2)--2026-04-14
 - [第一篇博客](https://github.com/Quitino/gitblog/issues/1)--2026-04-14
-## 生活 (4)
+## 生活 (5)
 
+- [临港滴水湖](https://github.com/Quitino/gitblog/issues/16)--2026-12-16
 - [20261205搬家](https://github.com/Quitino/gitblog/issues/15)--2026-12-12
 - [让自己成为自己让他们成为他们](https://github.com/Quitino/gitblog/issues/14)--2026-07-17
 - [2026房产卖出](https://github.com/Quitino/gitblog/issues/12)--2026-07-01
@@ -41,4 +42,4 @@ TODO list from [学习《强化学习》](https://github.com/Quitino/gitblog/iss
 
 
 ---
-文章总数：**15** ｜ 最近更新：**2026-12-16**
+文章总数：**15** ｜ 最近更新：**2026-12-17**
